@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(22, 22, 22);
+    font-family: Arial;
+    color: white;
+}
+.heading{
+    text-align: center;
+    color: white;
+}
+.game-button{
+    font-size: 80px;
+}
+.game-button{
+    padding: 20px;
+    background-color: rgb(22, 22, 22);
+    border-radius: 100px;
+    border-width: 3px;
+    border-color: rgb(209, 164, 3);
+    border-style: solid;
+    height: 160px;
+    width: 160px;
+    transition: border-width 0.1s;
+    transition: background-color 0.1s;
+    cursor: pointer;
+}
+.game-buttons-container{
+    display: flex;
+    justify-content: center;
+    column-gap: 15px;
+}
+.game-button:hover{
+    border-width: 5px;
+    background-color: rgb(34, 34, 34);
+}
+.game-button:active{
+    border-width: 7px;
+    background-color: rgb(46, 46, 46);
+}
